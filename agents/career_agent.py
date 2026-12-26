@@ -5,7 +5,7 @@ import json
 
 load_dotenv()
 
-client = Groq(api_key=os.getenv("grok_4a205c810839f7eb2b4f23f146a8aa21_369a28908e17938ad5f356fb4abd261cc8f39845604595ec1c4143ce77424acf"))
+client = Groq(api_key=os.getenv("Grok_api_key"))
 
 
 def career_counseling(profile, matched_jobs, roadmap):
