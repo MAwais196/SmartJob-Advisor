@@ -6,7 +6,7 @@ from docx import Document
 
 load_dotenv()
 
-client = Groq(api_key=os.getenv("groq_api_key"))
+client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 
 
 def extract_docx_text(file_path):
