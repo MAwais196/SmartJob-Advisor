@@ -7,7 +7,7 @@ import re
 
 load_dotenv()
 
-client = Groq(api_key=os.getenv("grok_api_key"))
+client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 
 
 def extract_job_details(title, description):
